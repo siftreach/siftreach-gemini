@@ -41,5 +41,6 @@ gemini extensions uninstall siftreach-gemini
 
 - Official MCP distribution & setup: https://siftreach.com/mcp/
 - Main MCP repository: https://github.com/siftreach/siftreach-mcp
+- Security & EU hosting: https://siftreach.com/security/
 - Privacy policy: https://siftreach.com/privacy/
 - Support: https://siftreach.com/contact/
